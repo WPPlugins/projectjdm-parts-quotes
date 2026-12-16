@@ -1,0 +1,19 @@
+{
+  "apiVersion": 3,
+  "name": "projectjdm/parts-quotes",
+  "version": "1.1.0",
+  "title": "Parts Quote Comparison",
+  "category": "widgets",
+  "icon": "calculator",
+  "description": "Compare the installed cost of two parts quotes. Optionally start with your prices.",
+  "textdomain": "projectjdm-parts-quotes",
+  "attributes": {
+    "parts": { "type": "string", "default": "" },
+    "shipping": { "type": "string", "default": "" },
+    "installation": { "type": "string", "default": "" },
+    "extras": { "type": "string", "default": "" },
+    "showPlanner": { "type": "boolean", "default": false }
+  },
+  "supports": { "html": false },
+  "editorScript": "projectjdm-parts-quotes-editor"
+}
